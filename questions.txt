@@ -1,0 +1,11 @@
+
+What is Python?|programming language
+Which function prints output in Python?|print
+Which keyword defines a function?|def
+Which symbol is used for comments?|#
+Which data type stores True or False?|bool
+Which function gets user input?|input
+Which loop repeats while a condition is true?|while
+Which keyword is used for conditions?|if
+Which method converts text to lowercase?|lower
+Which module provides shuffle?|random
