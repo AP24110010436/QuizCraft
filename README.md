@@ -1,77 +1,56 @@
-# QuizCraft - Terminal Quiz Game
 
-## About the Project
+# QuizCraft - Flashcard & Quiz Trainer
 
-QuizCraft is a Python-based terminal quiz application. It loads questions from a text file, displays them in random order, checks user answers and calculates the final score.
+## Project Description
 
-This project is developed as part of Week 1 of the SkillMe Python Internship.
+QuizCraft is a Python-based quiz application that allows
+players to practise different subjects through quizzes.
+
+It supports multiple quiz decks, typed questions,
+multiple-choice questions and player progress tracking.
 
 ## Features
 
-- Loads questions from a text file.
-- Randomly shuffles questions.
-- Accepts answers without case sensitivity.
-- Ignores extra spaces in answers.
-- Displays the final score and percentage.
-- Shows incorrect answers with correct answers.
-- Provides a Play Again option.
-- Skips blank and invalid lines.
+- Multiple quiz decks (Python and DSA)
+- Multiple-choice questions
+- Typed-answer questions
+- Automatic score calculation
+- Player progress saved using JSON
+- Statistics and best-score tracking
+- Separate progress for different players
 
 ## Technologies Used
 
-- Python 3.12
-- Visual Studio Code
-- Git
-- GitHub
+- Python
+- Object-Oriented Programming
+- JSON
+- VS Code
 
 ## Project Structure
 
-```
 QuizCraft/
-├── main.py
-├── questions.txt
-└── README.md
-```
+- main.py
+- models.py
+- storage.py
+- decks.json
+- progress.json
+- README.md
 
 ## How to Run
 
-1. Install Python 3.12.
-
-2. Open the project folder in VS Code.
-
+1. Install Python.
+2. Open the project in VS Code.
 3. Open the terminal.
+4. Run:
 
-4. Run the following command:
-
-   ```
    python main.py
-   ```
 
-5. Enter the number of questions.
+5. Enter your name.
+6. Select a deck and play.
 
-6. Answer the questions and view your final score.
+## Learning Outcomes
 
-## Python Concepts Used
-
-- Functions
-- Loops
-- Conditional Statements
-- Lists and Dictionaries
-- File Handling
-- String Methods
-- Random Module
-- Exception Handling
-
-## Project Details
-
-**Project Name:** QuizCraft
-
-**Internship:** SkillMe Python Internship
-
-**Week:** Week 1
-
-**Level:** Beginner
-
-## Author
-
-Akshaya Vadduri
+- Learned Python classes and objects.
+- Learned JSON file handling.
+- Learned modular programming.
+- Learned how to store and retrieve player data.

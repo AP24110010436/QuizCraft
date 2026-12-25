@@ -1,0 +1,62 @@
+
+{
+  "Python": [
+    {
+      "text": "What is Python?",
+      "answer": "Programming language",
+      "choices": [
+        "Programming language",
+        "Operating system",
+        "Database",
+        "Web browser"
+      ]
+    },
+    {
+      "text": "Which keyword is used to define a function in Python?",
+      "answer": "def",
+      "choices": ["function", "def", "fun", "define"]
+    },
+    {
+      "text": "Which data type stores True or False?",
+      "answer": "bool"
+    },
+    {
+      "text": "Which symbol is used for comments in Python?",
+      "answer": "#"
+    },
+    {
+      "text": "Which function displays output in Python?",
+      "answer": "print"
+    }
+  ],
+  "DSA": [
+    {
+      "text": "What does DSA stand for?",
+      "answer": "Data Structures and Algorithms",
+      "choices": [
+        "Data Structures and Algorithms",
+        "Digital System Architecture",
+        "Data Storage Application",
+        "Direct Software Access"
+      ]
+    },
+    {
+      "text": "Which data structure follows FIFO?",
+      "answer": "Queue",
+      "choices": ["Stack", "Queue", "Tree", "Graph"]
+    },
+    {
+      "text": "Which data structure follows LIFO?",
+      "answer": "Stack"
+    },
+    {
+      "text": "What is the time complexity of linear search?",
+      "answer": "O(n)",
+      "choices": ["O(1)", "O(n)", "O(log n)", "O(n^2)"]
+    },
+    {
+      "text": "Which data structure stores elements as key-value pairs?",
+      "answer": "Dictionary"
+    }
+  ]
+}

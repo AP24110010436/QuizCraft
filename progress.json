@@ -1,0 +1,30 @@
+{
+    "akki": {
+        "DSA": [
+            {
+                "deck": "DSA",
+                "score": 1,
+                "total": 5,
+                "date": "2026-12-25T16:49:46",
+                "wrong_answers": [
+                    {
+                        "question": "Which data structure follows FIFO?",
+                        "answer": "Queue"
+                    },
+                    {
+                        "question": "Which data structure follows LIFO?",
+                        "answer": "Stack"
+                    },
+                    {
+                        "question": "What is the time complexity of linear search?",
+                        "answer": "O(n)"
+                    },
+                    {
+                        "question": "Which data structure stores elements as key-value pairs?",
+                        "answer": "Dictionary"
+                    }
+                ]
+            }
+        ]
+    }
+}
