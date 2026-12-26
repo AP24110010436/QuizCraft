@@ -26,5 +26,65 @@
                 ]
             }
         ]
+    },
+    "akshaya": {
+        "Online Quiz": [
+            {
+                "deck": "Online Quiz",
+                "score": 1,
+                "total": 5,
+                "date": "2026-12-26T16:50:03",
+                "wrong_answers": [
+                    {
+                        "question": "In the original Spyro game who is the first villain?",
+                        "answer": "Gnasty Gnorc"
+                    },
+                    {
+                        "question": "What is the name of \"Team Fortress 2\" update, in which it became Free-to-play?",
+                        "answer": "\u00dcber Update"
+                    },
+                    {
+                        "question": "The Space Needle is located in which city?",
+                        "answer": "Seattle"
+                    },
+                    {
+                        "question": "The \u201cfairy\u201d type made it\u2019s debut in which generation of the Pokemon core series games?",
+                        "answer": "6th"
+                    }
+                ]
+            }
+        ]
+    },
+    "maha": {
+        "Online Quiz": [
+            {
+                "deck": "Online Quiz",
+                "score": 1,
+                "total": 6,
+                "date": "2026-12-26T16:55:42",
+                "wrong_answers": [
+                    {
+                        "question": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+                        "answer": "Rabbits"
+                    },
+                    {
+                        "question": "What happens when you roll 3 doubles in a row in Monopoly?",
+                        "answer": "Go to jail"
+                    },
+                    {
+                        "question": "Who is the Egyptian god of reproduction and lettuce?",
+                        "answer": "Min"
+                    },
+                    {
+                        "question": "Lenovo acquired IBM's personal computer division, including the ThinkPad line of laptops and tablets, in what year?",
+                        "answer": "2005"
+                    },
+                    {
+                        "question": "In the game Minecraft, how many iron ingots are required to make an iron golem?",
+                        "answer": "36"
+                    }
+                ]
+            }
+        ]
     }
 }

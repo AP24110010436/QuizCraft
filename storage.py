@@ -100,3 +100,27 @@ def get_player_stats(player_name):
         }
 
     return stats
+
+# Save online questions as a new local deck
+def save_deck(deck_name, questions):
+
+    decks = load_decks()
+
+    if deck_name in decks:
+        print("A deck with this name already exists!")
+        return False
+
+    decks[deck_name] = []
+
+    for question in questions:
+        decks[deck_name].append({
+            "text": question.text,
+            "answer": question.answer,
+            "choices": question.choices
+        })
+
+    with open(DECKS_FILE, "w", encoding="utf-8") as file:
+        json.dump(decks, file, indent=4)
+
+    print("Online quiz saved as a new deck successfully!")
+    return True
